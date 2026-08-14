@@ -114,6 +114,17 @@ browser_eval(url: "https://example.com", js: "() => ({ title: document.title, li
 browser_screenshot("https://example.com", path: "C:/tmp/page.png")
 ```
 
+## 🧪 兼容性
+
+| 项 | 说明 |
+|---|---|
+| DSH 版本 | 0.1.x（动态 Cordis 插件机制，`cordis_define` / `code.host`） |
+| Node.js | 18+（桥接脚本运行时） |
+| 已验证环境 | Windows 11 + Node v24 + DSH 0.1.0-rc.6（2026-08-14 实测） |
+| 浏览器通道 | 需要本机 Chrome / Edge + `playwright-core` |
+
+> ⚠️ 注意：本插件的 `web_fetch` 工具与官方 `@deepseek-ai/dsh-tool-web` 在启用 `fetchEnabled` 时注册的 `web_fetch` 同名，二者**不要同时启用**（二选一）。`web_search` 等其他官方工具不受影响。
+
 ## 📄 许可
 
 [MIT](LICENSE)
