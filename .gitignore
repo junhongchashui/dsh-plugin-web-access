@@ -1,0 +1,18 @@
+# 依赖
+node_modules/
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+
+# 环境变量与密钥
+.env
+.env.*
+
+# 截图与运行产物
+*.png.tmp
+screenshots/
+
+# 系统文件
+Thumbs.db
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "name": "dsh-plugin-web-access",
+  "version": "0.1.0",
+  "description": "纯本地的智能体按需网页访问技能：命令行抓取 + 无头浏览器控制双通道，全部本地运行、免费、无需 API Key。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "web",
+    "browser-automation",
+    "playwright",
+    "agent"
+  ],
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "plugin",
+    "webtools",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright-core": "^1.45.0"
+  }
+}
